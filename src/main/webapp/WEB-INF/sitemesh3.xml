@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemesh>
+    <!-- Default decorator for all pages -->
+    <mapping path="/*" decorator="/default.jsp"/>
+    
+    <!-- Exclude certain paths from decoration -->
+    <mapping path="/login" decorator=""/>
+    <mapping path="/register" decorator=""/>
+    <mapping path="/forgot-password" decorator=""/>
+    <mapping path="/index.jsp" decorator=""/>
+    
+    <!-- Static resources should not be decorated -->
+    <mapping path="/css/*" decorator=""/>
+    <mapping path="/js/*" decorator=""/>
+    <mapping path="/images/*" decorator=""/>
+    <mapping path="/fonts/*" decorator=""/>
+</sitemesh>
